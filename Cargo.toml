@@ -17,4 +17,4 @@ reqwest = { version = "0.10", features = ["json", "cookies"] }
 lazy_static = "1.4.0"
 regex = "1"
 chrono = "0.4"
-jsonwebtoken = "7"
+jsonwebtoken = "10"
